@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "vision": "Vision",
+    "features": "Funktionen",
+    "about": "Über",
+    "contact": "Kontakt",
+    "getStarted": "Loslegen"
+  },
+  "hero": {
+    "title": "Ganzheitliche Sicherheitsentscheidungen",
+    "subtitle": "Aufbau des intelligenten Sicherheitsbetriebssystems der nächsten Generation",
+    "description": "Befähigung von Einzelpersonen und Organisationen mit umfassenden Sicherheitsentscheidungsfähigkeiten. Wo Recht, Sicherheit, IT und Wirtschaft zusammenkommen.",
+    "ctaExplore": "Zukunft erkunden",
+    "ctaDemo": "Demo ansehen"
+  },
+  "vision": {
+    "title": "Perspektive bestimmt Wahrnehmung",
+    "subtitle": "Perspective Determines Perception",
+    "description": "In der Sicherheit gibt es kein absolutes Gut oder Böse—nur verschiedene Perspektiven. Traditionelle Sicherheitsprodukte betrachten Bedrohungen aus einem einzelnen defensiven Winkel. SecuClaw vereint vier Kerndisziplinen: Recht, Sicherheit, IT und Wirtschaft.",
+    "lightTitle": "Die lichte Seite",
+    "lightDesc": "Verteidigung, Compliance, Risikominderung—unzerbrechliche digitale Festungen bauen",
+    "darkTitle": "Die dunkle Seite",
+    "darkDesc": "Angriff, Penetrationstests, Bedrohungsjagd—wie ein Angreifer denken, um voraus zu bleiben"
+  },
+  "pillars": {
+    "title": "Die vier Säulen von SecuClaw",
+    "legal": {
+      "title": "Recht",
+      "description": "Compliance-Bewertung, rechtliche Risikoanalyse, regulatorisches Rahmenwerk-Mapping"
+    },
+    "security": {
+      "title": "Sicherheit",
+      "description": "Bedrohungserkennung, Schwachstellenbewertung, Vorfallreaktions-Orchestrierung"
+    },
+    "it": {
+      "title": "IT",
+      "description": "Technische Architekturprüfung, Systemhärtung, Infrastruktursicherheit"
+    },
+    "business": {
+      "title": "Wirtschaft",
+      "description": "Risikokvantifizierung, Auswirkungsanalyse, Sicherheits-ROI-Optimierung"
+    }
+  },
+  "features": {
+    "title": "Fähigkeiten",
+    "subtitle": "Was SecuClaw ermöglicht",
+    "items": {
+      "1": {
+        "title": "Multiperspektivische Analyse",
+        "description": "Jede Sicherheitsfrage wird gleichzeitig aus vier Winkeln beantwortet"
+      },
+      "2": {
+        "title": "Angriffs- und Verteidigungssimulation",
+        "description": "Wie Angreifer denken und gleichzeitig undurchdringbare Verteidigung aufbauen"
+      },
+      "3": {
+        "title": "Rechtliche Compliance-Integration",
+        "description": "Entscheidungen automatisch auf regulatorische Anforderungen abbilden"
+      },
+      "4": {
+        "title": "Geschäftsrisiko-Quantifizierung",
+        "description": "Technische Risiken in Geschäftsauswirkungsmetriken übersetzen"
+      },
+      "5": {
+        "title": "Echtzeit-Bedrohungsinformationen",
+        "description": "Mit prädiktiver Analyse neuen Bedrohungen einen Schritt voraus sein"
+      },
+      "6": {
+        "title": "Anpassbare Entscheidungsrahmen",
+        "description": "Organizationsspezifische Sicherheits-Playbooks erstellen"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Was Sicherheitsführer sagen",
+    "items": {
+      "1": {
+        "quote": "SecuClaw hat verändert, wie unser Team an Sicherheitsentscheidungen herangeht. Die multiperspektivische Analyse hat Risiken aufgedeckt, die wir nie gesehen haben.",
+        "author": "Alex Chen",
+        "role": "CISO, TechCorp Asia"
+      },
+      "2": {
+        "quote": "Endlich ein Sicherheitstool, das die Sprache der Wirtschaft spricht. Unser Vorstand versteht Risiken jetzt in für sie relevanten Begriffen.",
+        "author": "Sarah Johnson",
+        "role": "VP Sicherheit, Global Finance"
+      },
+      "3": {
+        "quote": "Allein die rechtliche Compliance-Integration ist es wert. Was früher Wochen dauerte, passiert jetzt in Echtzeit.",
+        "author": "Michael Park",
+        "role": "Sicherheitsdirektor, Gesundheitssysteme"
+      }
+    }
+  },
+  "cta": {
+    "title": "Beginne deine Reise zur ganzheitlichen Sicherheit",
+    "subtitle": "Warte liste für Frühzugang beitreten",
+    "placeholder": "E-Mail eingeben",
+    "button": "Zugang anfordern"
+  },
+  "footer": {
+    "description": "SecuClaw - Intelligentes Sicherheitsbetriebssystem der nächsten Generation für ganzheitliche Entscheidungsfindung.",
+    "product": "Produkt",
+    "company": "Unternehmen",
+    "legal": "Rechtliches",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen",
+    "copyright": "© 2026 SecuClaw. Alle Rechte vorbehalten."
+  }
+}

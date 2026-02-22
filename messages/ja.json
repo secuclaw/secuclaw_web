@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "vision": "ビジョン",
+    "features": "機能",
+    "about": "概要",
+    "contact": "お問い合わせ",
+    "getStarted": "始める"
+  },
+  "hero": {
+    "title": "全視点セキュリティ意思決定",
+    "subtitle": "次世代インテリジェントセキュリティOSの構築",
+    "description": "個人と組織に包括的なセキュリティ意思決定能力を付与。法律、セキュリティ、IT、ビジネスの融合。",
+    "ctaExplore": "未来を探索",
+    "ctaDemo": "デモを見る"
+  },
+  "vision": {
+    "title": "視点が認識を決定する",
+    "subtitle": "Perspective Determines Perception",
+    "description": "セキュリティにおいて、善悪の絶対的な区別はありません—there are only different perspectives。従来のセキュリティ製品は単一の防御角度から脅威を見ていました。SecuClawは4つのコア学問を融合します：法律、セキュリティ、IT、ビジネス。",
+    "lightTitle": "光のある側",
+    "lightDesc": "防御、コンプライアンス、リスク軽減—壊れないデジタル要塞の構築",
+    "darkTitle": "影のある側",
+    "darkDesc": "攻撃、侵入テスト、脅威ハンティング—先手を打つために攻撃者のように考える"
+  },
+  "pillars": {
+    "title": "SecuClawの4つの柱",
+    "legal": {
+      "title": "法律",
+      "description": "コンプライアンス評価、法律リスク分析、規制フレームワークマッピング"
+    },
+    "security": {
+      "title": "セキュリティ",
+      "description": "脅威検出、脆弱性評価、インシデント対応オーケストレーション"
+    },
+    "it": {
+      "title": "IT",
+      "description": "技術アーキテクチャレビュー、システム硬化、インフラセキュリティ"
+    },
+    "business": {
+      "title": "ビジネス",
+      "description": "リスク定量化影響分析、セキュリティROI最適化"
+    }
+  },
+  "features": {
+    "title": "コア機能",
+    "subtitle": "SecuClawがセキュリティを強化",
+    "items": {
+      "1": {
+        "title": "マルチパースペクティブ分析",
+        "description": "すべてのセキュリティ質問に対して4つの角度から同時に回答"
+      },
+      "2": {
+        "title": "攻守シミュレーション",
+        "description": "攻撃者のように考えながら、堅牢な防御を構築"
+      },
+      "3": {
+        "title": "法律コンプライアンス統合",
+        "description": "意思決定を規制要件に自動的にマッピング"
+      },
+      "4": {
+        "title": "ビジネスリスク定量化",
+        "description": "技術リスクをビジネスインパクト指標に変換"
+      },
+      "5": {
+        "title": "リアルタイム脅威インテリジェンス",
+        "description": "予測分析で新興脅威を先取り"
+      },
+      "6": {
+        "title": "カスタム意思決定フレームワーク",
+        "description": "組織固有のセキュリティプレイブックを構築"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "セキュリティリーダーの声",
+    "items": {
+      "1": {
+        "quote": "SecuClawはチームのセキュリティ意思決定アプローチを変えました。多視点分析は私たちが从未见过的リスクを発見しました。",
+        "author": "陳Alex",
+        "role": "CIO、アジアテックコープ"
+      },
+      "2": {
+        "quote": "ようやくと業務言語を話すセキュリティツールが出ました。経営陣は理解できるリスク指標を理解できるようになりました。",
+        "author": "Sarah Johnson",
+        "role": "セキュリティ担当VP、グローバルファイナンス"
+      },
+      "3": {
+        "quote": "法律コンプライアンス統合だけで価値があります。以前は数週間かかっていたことがリアルタイムでできるようになりました。",
+        "author": "朴Michael",
+        "role": "セキュリティディレクター、医療システム"
+      }
+    }
+  },
+  "cta": {
+    "title": "全視点セキュリティの旅を始める",
+    "subtitle": "早期アクセス用のウェイトリストに参加",
+    "placeholder": "メールアドレスを入力",
+    "button": "アクセスをリクエスト"
+  },
+  "footer": {
+    "description": "SecuClaw - 全視点意思決定のための次世代インテリジェントセキュリティOS。",
+    "product": "製品",
+    "company": "会社",
+    "legal": "法的情報",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "copyright": "© 2026 SecuClaw. All rights reserved."
+  }
+}

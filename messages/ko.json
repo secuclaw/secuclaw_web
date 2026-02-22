@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "vision": "비전",
+    "features": "기능",
+    "about": "정보",
+    "contact": "연락처",
+    "getStarted": "시작하기"
+  },
+  "hero": {
+    "title": "전체 관점 보안 의사결정",
+    "subtitle": "차세대 지능형 보안 운영체제 구축",
+    "description": "개인 및 조직에 포괄적인 보안 의사결정 능력 부여. 법률, 보안, IT, 비즈니스 통합.",
+    "ctaExplore": "미래 탐색",
+    "ctaDemo": "데모 보기"
+  },
+  "vision": {
+    "title": "관점이 인식을 결정한다",
+    "subtitle": "Perspective Determines Perception",
+    "description": "보안에는 절대적인 선악이 없습니다—오직 다른 관점만이 있습니다. 전통적인 보안 제품은 단일 방어 각도에서 위협을 viewing했습니다. SecuClaw는 네 가지 핵심 학문을 통합합니다: 법률, 보안, IT, 비즈니스.",
+    "lightTitle": "빛의 측면",
+    "lightDesc": "방어, 규정 준수, 위험 완화—무적의 디지털 요새 구축",
+    "darkTitle": "어둠의 측면",
+    "darkDesc": "공격, 침투 테스트, 위협 헌팅—领先하기 위해 공격자처럼 생각"
+  },
+  "pillars": {
+    "title": "SecuClaw의 네 가지 기둥",
+    "legal": {
+      "title": "법률",
+      "description": "규정 준수 평가, 법적 위험 분석, 규제 프레임워크 매핑"
+    },
+    "security": {
+      "title": "보안",
+      "description": "위협 탐지, 취약점 평가, 사고 대응 오케스트레이션"
+    },
+    "it": {
+      "title": "IT",
+      "description": "기술 아키텍처 검토, 시스템 강화, 인프라 보안"
+    },
+    "business": {
+      "title": "비즈니스",
+      "description": "위험 정량화, 영향 분석, 보안 ROI 최적화"
+    }
+  },
+  "features": {
+    "title": "핵심 역량",
+    "subtitle": "SecuClaw가 보안을 강화합니다",
+    "items": {
+      "1": {
+        "title": "다중 관점 분석",
+        "description": "모든 보안 질문에 네 가지 각도에서 동시에 답변"
+      },
+      "2": {
+        "title": "공수 시뮬레이션",
+        "description": "공격자처럼 생각하면서도 견고한 방어 구축"
+      },
+      "3": {
+        "title": "법률 규정 준수 통합",
+        "description": "의사결정을 규제 요구에 자동으로 매핑"
+      },
+      "4": {
+        "title": "비즈니스 위험 정량화",
+        "description": "기술 위험을 비즈니스 영향 지표로 변환"
+      },
+      "5": {
+        "title": "실시간 위협 인텔리전스",
+        "description": "예측 분석으로 등장하는 위협을 선제적으로 대응"
+      },
+      "6": {
+        "title": "맞춤형 의사결정 프레임워크",
+        "description": "조직별 보안 플레이북 구축"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "보안 리더들의 말씀",
+    "items": {
+      "1": {
+        "quote": "SecuClaw는 팀의 보안 의사결정 접근 방식을 바꾸었습니다. 다중 관점 분석은 우리가 전에 알지 못했던 위험을 발견하게 해주었습니다.",
+        "author": "Chen Alex",
+        "role": "CISO, 아시아테크코프"
+      },
+      "2": {
+        "quote": "마침내 비즈니스 언어를 말하는 보안 도구가 나왔습니다. 이사회가 공감하는 위험 지표를 이해할 수 있게 되었습니다.",
+        "author": "Sarah Johnson",
+        "role": "보안 담당 VP, 글로벌 금융"
+      },
+      "3": {
+        "quote": "법률 규정 준수 통합만으로도 충분한 가치가 있습니다.以前は数週間かかっていた 것이 실시간でできるようになりました.",
+        "author": "Park Michael",
+        "role": "보안 디렉터, 의료 시스템"
+      }
+    }
+  },
+  "cta": {
+    "title": "전체 관점 보안 여정을 시작하세요",
+    "subtitle": "얼리 액세스를 위한 대기열에 참여하세요",
+    "placeholder": "이메일 주소 입력",
+    "button": "액세스 요청"
+  },
+  "footer": {
+    "description": "SecuClaw - 전 관점 의사결정을 위한 차세대 지능형 보안 운영체제.",
+    "product": "제품",
+    "company": "회사",
+    "legal": "법적 정보",
+    "privacy": "개인정보 처리방침",
+    "terms": "서비스 이용약관",
+    "copyright": "© 2026 SecuClaw. All rights reserved."
+  }
+}

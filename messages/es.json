@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "vision": "Visión",
+    "features": "Características",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "getStarted": "Comenzar"
+  },
+  "hero": {
+    "title": "Decisiones de Seguridad Multiperspectiva",
+    "subtitle": "Construyendo el Sistema Operativo de Seguridad Inteligente de Próxima Generación",
+    "description": "Empoderando a individuos y organizaciones con capacidades integrales de toma de decisiones de seguridad. Donde convergen ley, seguridad, TI y negocio.",
+    "ctaExplore": "Explorar el Futuro",
+    "ctaDemo": "Ver Demo"
+  },
+  "vision": {
+    "title": "La Perspectiva Determina la Percepción",
+    "subtitle": "Perspective Determines Perception",
+    "description": "En seguridad no existe el bien o el mal absoluto—solo diferentes perspectivas. Los productos tradicionales de seguridad ven las amenazas desde un único ángulo defensivo. SecuClaw fusiona cuatro disciplinas centrales: Legal, Seguridad, TI y Negocio.",
+    "lightTitle": "El Lado de la Luz",
+    "lightDesc": "Defensa, cumplimiento, mitigación de riesgos—construyendo fortalezas digitales irrompibles",
+    "darkTitle": "El Lado Oscuro",
+    "darkDesc": "Ataque, pruebas de penetración, cacería de amenazas—pensar como el atacante para mantenerse adelante"
+  },
+  "pillars": {
+    "title": "Los Cuatro Pilares de SecuClaw",
+    "legal": {
+      "title": "Legal",
+      "description": "Evaluación de cumplimiento, análisis de riesgos legales, mapeo de marcos regulatorios"
+    },
+    "security": {
+      "title": "Seguridad",
+      "description": "Detección de amenazas, evaluación de vulnerabilidades, orquestación de respuesta a incidentes"
+    },
+    "it": {
+      "title": "TI",
+      "description": "Revisión de arquitectura técnica, endurecimiento de sistemas, seguridad de infraestructura"
+    },
+    "business": {
+      "title": "Negocio",
+      "description": "Cuantificación de riesgos, análisis de impacto, optimización del ROI de seguridad"
+    }
+  },
+  "features": {
+    "title": "Capacidades",
+    "subtitle": "Lo que SecuClaw Posibilita",
+    "items": {
+      "1": {
+        "title": "Análisis Multiperspectiva",
+        "description": "Cada pregunta de seguridad respondida desde cuatro ángulos simultáneamente"
+      },
+      "2": {
+        "title": "Simulación Ofensiva y Defensiva",
+        "description": "Pensar como los atacantes mientras se construyen defensas impenetrable"
+      },
+      "3": {
+        "title": "Integración de Cumplimiento Legal",
+        "description": "Mapear automáticamente las decisiones a requisitos regulatorios"
+      },
+      "4": {
+        "title": "Cuantificación de Riesgos de Negocio",
+        "description": "Traducir riesgos técnicos a métricas de impacto de negocio"
+      },
+      "5": {
+        "title": "Inteligencia de Amenazas en Tiempo Real",
+        "description": "Mantente adelante de amenazas emergentes con análisis predictivo"
+      },
+      "6": {
+        "title": "Marcos de Decisión Personalizables",
+        "description": "Construir playbooks de seguridad específicos para la organización"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Lo que Dicen los Líderes de Seguridad",
+    "items": {
+      "1": {
+        "quote": "SecuClaw cambió cómo nuestro equipo aborda las decisiones de seguridad. El análisis multiperspectiva reveló riesgos que nunca vimos.",
+        "author": "Alex Chen",
+        "role": "CISO, TechCorp Asia"
+      },
+      "2": {
+        "quote": "Finalmente, una herramienta de seguridad que habla el lenguaje del negocio. Nuestra junta ahora entiende el riesgo en términos que le importan.",
+        "author": "Sarah Johnson",
+        "role": "VP Seguridad, Finanzas Global"
+      },
+      "3": {
+        "quote": "La integración de cumplimiento legal por sí sola vale la pena. Lo que solía tomar semanas ahora sucede en tiempo real.",
+        "author": "Michael Park",
+        "role": "Director de Seguridad, Sistemas de Salud"
+      }
+    }
+  },
+  "cta": {
+    "title": "Comienza Tu Viaje de Seguridad Multiperspectiva",
+    "subtitle": "Únete a la lista de espera para acceso temprano",
+    "placeholder": "Ingresa tu correo",
+    "button": "Solicitar Acceso"
+  },
+  "footer": {
+    "description": "SecuClaw - Sistema operativo de seguridad inteligente de próxima generación para toma de decisiones multiperspectiva.",
+    "product": "Producto",
+    "company": "Empresa",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "copyright": "© 2026 SecuClaw. Todos los derechos reservados."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "vision": "Vision",
+    "features": "Features",
+    "about": "About",
+    "contact": "Contact",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": "All-Perspective Security Decisions",
+    "subtitle": "Building the Next-Gen Intelligent Security Operating System",
+    "description": "Empowering individuals and organizations with comprehensive security decision-making capabilities. Where law, security, IT, and business converge.",
+    "ctaExplore": "Explore the Future",
+    "ctaDemo": "View Demo"
+  },
+  "vision": {
+    "title": "Perspective Determines Perception",
+    "subtitle": "认知决定决策",
+    "description": "In security, there is no absolute good or evil—only different perspectives. Traditional security products view threats from a single defensive angle. SecuClaw fuses four core disciplines: Legal, Security, IT, and Business.",
+    "lightTitle": "The Light Side",
+    "lightDesc": "Defense, compliance, risk mitigation—building unbreakable digital fortresses",
+    "darkTitle": "The Dark Side",
+    "darkDesc": "Offense, penetration testing, threat hunting—thinking like the attacker to stay ahead"
+  },
+  "pillars": {
+    "title": "Four Pillars of SecuClaw",
+    "legal": {
+      "title": "Legal",
+      "description": "Compliance assessment, legal risk analysis, regulatory framework mapping"
+    },
+    "security": {
+      "title": "Security",
+      "description": "Threat detection, vulnerability assessment, incident response orchestration"
+    },
+    "it": {
+      "title": "IT",
+      "description": "Technical architecture review, system hardening, infrastructure security"
+    },
+    "business": {
+      "title": "Business",
+      "description": "Risk quantification, impact analysis, security ROI optimization"
+    }
+  },
+  "features": {
+    "title": "Capabilities",
+    "subtitle": "What SecuClaw Enables",
+    "items": {
+      "1": {
+        "title": "Multi-Perspective Analysis",
+        "description": "Every security question answered from four angles simultaneously"
+      },
+      "2": {
+        "title": "Offensive & Defensive Simulation",
+        "description": "Think like attackers while building impenetrable defenses"
+      },
+      "3": {
+        "title": "Legal Compliance Integration",
+        "description": "Automatically map decisions to regulatory requirements"
+      },
+      "4": {
+        "title": "Business Risk Quantification",
+        "description": "Translate technical risks into business impact metrics"
+      },
+      "5": {
+        "title": "Real-Time Threat Intelligence",
+        "description": "Stay ahead of emerging threats with predictive analysis"
+      },
+      "6": {
+        "title": "Custom Decision Frameworks",
+        "description": "Build organization-specific security playbooks"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What Security Leaders Say",
+    "items": {
+      "1": {
+        "quote": "SecuClaw changed how our team approaches security decisions. The multi-perspective analysis revealed risks we never saw.",
+        "author": "Alex Chen",
+        "role": "CISO, TechCorp Asia"
+      },
+      "2": {
+        "quote": "Finally, a security tool that speaks the language of business. Our board now understands risk in terms they care about.",
+        "author": "Sarah Johnson",
+        "role": "VP Security, Global Finance"
+      },
+      "3": {
+        "quote": "The legal compliance integration alone is worth it. What used to take weeks now happens in real-time.",
+        "author": "Michael Park",
+        "role": "Security Director, Healthcare Systems"
+      }
+    }
+  },
+  "cta": {
+    "title": "Begin Your All-Perspective Security Journey",
+    "subtitle": "Join the waitlist for early access",
+    "placeholder": "Enter your email",
+    "button": "Request Access"
+  },
+  "footer": {
+    "description": "SecuClaw - Next-generation intelligent security operating system for all-perspective decision making.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2026 SecuClaw. All rights reserved."
+  }
+}
